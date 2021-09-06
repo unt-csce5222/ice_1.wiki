@@ -1,5 +1,9 @@
 #### Extract Autonomous Cars data, merge with article data and perform exploratory data analysis.
 
+#### Github Links
+* Repository - https://github.com/unt-csce5222/ice_1
+* Wiki - https://github.com/unt-csce5222/ice_1/wiki
+
 #### Steps
 1. Using Google news API, get the news articles that has contents related to 'Autonomous Cars'
 2. Merge the data with data provided in the article, replace 'tech' class with 'Autonomous Cars' from previous step.
