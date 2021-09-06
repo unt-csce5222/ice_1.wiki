@@ -1,3 +1,6 @@
+#### Assignment 1 - CSCE 5222.
+**Student Name: Naga Sumanth Vankadari**
+
 #### Extract Autonomous Cars data, merge with article data and perform exploratory data analysis.
 
 #### Github Links
