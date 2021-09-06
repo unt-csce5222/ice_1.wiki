@@ -480,7 +480,7 @@ plt.show()
 
 
     
-![png](images/output_4_0.png)
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_4_0.png)
     
 
 
@@ -587,8 +587,8 @@ text = bars.mark_text(
 
 ```
 
-
-    <vega.vegalite.VegaLite at 0x7f94bd2f7700>
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_5_0.png)
+   
 
 
 
@@ -613,7 +613,7 @@ sns.distplot(df['News_length']).set_title('News length distribution');
 
 
     
-![png](output_9_0.png)
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_9_0.png)
     
 
 
@@ -653,7 +653,7 @@ sns.distplot(df_95['News_length']).set_title('News length distribution');
 
 
     
-![png](output_12_0.png)
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_12_0.png)
     
 
 
@@ -692,7 +692,7 @@ sns.boxplot(data=df, x='Category', y='News_length', width=.5);
 
 
     
-![png](output_16_0.png)
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_16_0.png)
     
 
 
@@ -707,7 +707,7 @@ sns.boxplot(data=df_95, x='Category', y='News_length');
 
 
     
-![png](output_18_0.png)
+![](https://github.com/unt-csce5222/ice_1/blob/main/images/output_18_0.png)
     
 
 
