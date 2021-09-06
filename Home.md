@@ -1,4 +1,9 @@
-#### Extract Autonomous Cars data
+#### Extract Autonomous Cars data, merge with article data and perform exploratory data analysis.
+
+#### Steps
+1. Using Google news API, get the news articles that has contents related to 'Autonomous Cars'
+2. Merge the data with data provided in the article, replace 'tech' class with 'Autonomous Cars' from previous step.
+3. Perform Exploratory Data Analysis on the resultant dataset from step 2.
 
 
 ```python
@@ -727,3 +732,8 @@ with open('News_dataset.pickle', 'wb') as output:
 ```python
 
 ```
+
+
+#### References
+* Article - https://towardsdatascience.com/text-classification-in-python-dd95d264c802
+* Extract news articles using Google API - https://medium.com/analytics-vidhya/googlenews-api-live-news-from-google-news-using-python-b50272f0a8f0
